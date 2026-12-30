@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>My 3D Model Web Viewer</title>
+    <title>Manojkumar C | 3D Developer Hub</title>
 
     <!-- Google Model Viewer -->
     <script type="module"
@@ -194,12 +194,18 @@
 <body>
 
     <!-- Full Screen 3D Model -->
+    <div id="hub-loading" style="position:fixed;inset:0;display:grid;place-items:center;color:#fff;font:600 20px Arial;background:#020611;z-index:10">Loading Manoj's 3D Developer World…</div>
     <model-viewer
         src="my_model.glb"
-        alt="3D Model"
+        alt="Manojkumar C 3D Developer Hub"
         camera-controls
+        camera-orbit="180deg 72deg 55%"
+        field-of-view="32deg"
+        min-camera-orbit="auto 45deg 35%"
+        max-camera-orbit="auto 88deg 120%"
         auto-rotate
-        rotation-per-second="30deg"
+        auto-rotate-delay="2500"
+        rotation-per-second="12deg"
         shadow-intensity="1"
         exposure="1"
         environment-image="neutral"
@@ -209,5 +215,6 @@
 <div class="plane-flight">
     <div class="airplane">✈</div>
 </div>
+<script>document.querySelector('model-viewer').addEventListener('load',()=>{const l=document.getElementById('hub-loading');if(l)l.remove();});</script>
 </body>
 </html>
