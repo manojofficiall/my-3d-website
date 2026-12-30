@@ -151,7 +151,7 @@
 .hub-tree{background:none;border:none;font-size:110px;line-height:1;transform:translate(-50%,-100%);filter:drop-shadow(0 10px 12px rgba(0,0,0,.55));pointer-events:none}
 @media(max-width:600px){.hub-tree{font-size:64px}}
 </style>
-<style id="android-mobile-hub">@media(max-width:767px){html,body{margin:0;height:100dvh;overflow:hidden}model-viewer{width:100vw!important;height:100dvh!important}.hub-navigation{top:auto!important;bottom:10px!important;left:10px!important;right:10px!important;max-height:30dvh!important;padding:10px 12px!important;gap:6px!important}.hub-navigation h2{font-size:13px!important}.hub-navigation a{font-size:12px!important;padding:8px 10px!important}#hub-loading{font-size:15px!important;padding:0 20px;text-align:center}}</style></head>
+<style id="android-mobile-hub">@media(max-width:767px){html,body{margin:0;height:100dvh;overflow:hidden}model-viewer{width:100vw!important;height:100dvh!important}.hub-navigation{top:auto!important;bottom:10px!important;left:10px!important;right:10px!important;max-height:30dvh!important;padding:10px 12px!important;gap:6px!important}.hub-navigation h2{font-size:13px!important}.hub-navigation a{font-size:12px!important;padding:8px 10px!important}#hub-loading{font-size:15px!important;padding:0 20px;text-align:center}}</style><style id="mobile-ar-links">#mobile-ar-button{display:none}@media(max-width:767px){.hub-navigation{top:10px!important;bottom:auto!important;left:10px!important;right:10px!important;flex-direction:row!important;align-items:center;overflow-x:auto!important;overflow-y:hidden!important;max-height:none!important;scrollbar-width:none}.hub-navigation h2,.hub-navigation .section-title{display:none!important}.hub-navigation a{white-space:nowrap!important;flex:0 0 auto}#mobile-ar-button{display:block;position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:50;padding:15px 24px;border:0;border-radius:999px;background:#ffd76a;color:#111;font:800 15px Arial;box-shadow:0 10px 30px rgba(0,0,0,.45)}}</style></head>
 
 <body>
 
@@ -171,7 +171,11 @@
         shadow-intensity="1"
         exposure="1"
         environment-image="neutral"
-        ar>
+        ar
+        ar-modes="webxr scene-viewer quick-look"
+        ar-scale="auto"
+        ar-placement="floor">
+        <button slot="ar-button" id="mobile-ar-button">📷 View in your room</button>
     </model-viewer>
     
 <nav class="hub-navigation">
