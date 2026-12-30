@@ -158,8 +158,7 @@
         src="my_model.glb"
         alt="Manojkumar C 3D Developer Hub"
         camera-controls
-        camera-orbit="0deg 72deg 80%"
-        orientation="0deg 0deg 180deg"
+        camera-orbit="180deg 75deg 100%"
         field-of-view="32deg"
         min-camera-orbit="auto 45deg 35%"
         max-camera-orbit="auto 88deg 120%"
@@ -223,6 +222,6 @@
 <div class="plane-flight">
     <div class="airplane">✈</div>
 </div>
-<script>document.querySelector('model-viewer').addEventListener('load',()=>{const l=document.getElementById('hub-loading');if(l)l.remove();});</script>
+<script>const mv=document.querySelector('model-viewer');mv.addEventListener('load',()=>{mv.cameraOrbit='180deg 75deg 100%';mv.jumpCameraToGoal();const l=document.getElementById('hub-loading');if(l)l.remove();});</script>
 </body>
 </html>
